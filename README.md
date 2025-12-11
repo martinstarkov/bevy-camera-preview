@@ -1,5 +1,7 @@
 # Bevy Camera Sensor to UI Preview & Headless Rendering Example
 
+![Demo of camera preview in inspector UI.](demo.png)
+
 This repository show how to:
 
 - Capture rendered camera frames in Bevy (GPU to CPU to image)
